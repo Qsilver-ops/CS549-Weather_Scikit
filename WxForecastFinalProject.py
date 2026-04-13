@@ -6,7 +6,8 @@
 # #**Student: Jorge Arellano**
 ## Weather Prediction: Will It Rain Tomorrow?
 ### Overview
-This notebook implements and evaluates a machine learning model to predict whether it will rain the next day using historical weather data. The goal is to compare model performance and analyze prediction accuracy.
+This notebook implements and evaluates a machine learning model to predict whether it will rain the next day using historical weather data. 
+The goal is to compare model performance and analyze prediction accuracy.
 
 ### Dataset
 The model uses daily weather observations including temperature, humidity, wind speed, and pressure.
@@ -22,23 +23,6 @@ The model uses daily weather observations including temperature, humidity, wind 
 ### How to Run
 Run cells from top to bottom. All preprocessing and training steps are included.
 
-# # README:
-# **Requirements**
-# - Python 3.9+
-# - numpy, pandas, scikit-learn, torch
-# 
-# **Data Files**
-# This project uses two datasets:
-# - `train_weather.csv`
-# - `test_weather.csv`
-# 
-# **Running the Project**
-# 1. Open `WxForecastFinalProject.ipynb`.
-# 2. **Update the dataset paths** in the following cell:
-# ```python
-# train_path = r"PATH_TO_YOUR_FOLDER/train_weather.csv"
-# test_path  = r"PATH_TO_YOUR_FOLDER/test_weather.csv"
-# resource https://www.kaggle.com/competitions/weather-forecast/data?select=train_weather.csv 
 
 # In[1]:
 
